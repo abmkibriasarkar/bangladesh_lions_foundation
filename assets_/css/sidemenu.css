@@ -1,0 +1,58 @@
+.parallaxControls>.pointerDiv>.pointerText a{
+    color: #FF9404 !important;
+}
+@media screen and (min-width:2000px){
+.parallaxControls{top:calc(50% - 32px);top:-webkit-calc(50% - 32px)}
+}
+@keyframes fadein{from{opacity:0}
+to{opacity:1}
+}
+.parallaxControls{position:fixed;top:-moz-calc(50% - 250px);top:-webkit-calc(50% - 250px);top:-o-calc(50% - 250px);top:calc(50% - 250px);width:10rem;z-index:995;right:2rem}
+.parallaxControls.showAll{position:fixed;top:-moz-calc(50% - 250px);top:-webkit-calc(50% - 250px);top:-o-calc(50% - 250px);top:calc(50% - 250px);width:10rem;z-index:3;right:2.5rem}
+.parallaxControls>.pointerDiv>.point{box-sizing:border-box;height:2rem;width:.2rem;border:1px solid #F25622;background: #F25622;opacity:.6;display:block;margin-top:.3rem;margin-left:1.1rem}
+.parallaxControls.showAll>.pointerDiv>.pointerText{position:absolute;display:block;top:.1rem;font-size:.8rem;line-height:2rem !important;opacity:.6;color:#FF9404;width:10.1rem;height:2rem;left:.4rem;text-align:left;padding-left:2rem}
+.parallaxControls>.pointerDiv>.pointerText{display:none}
+.parallaxControls.showAll>.active>.pointerText{position:absolute;display:block;top:.1rem;font-size:.8rem;line-height:2rem !important;color:#FF9404;width:10.1rem;height:2rem;left:.4rem;background-color:#FFF;text-align:left;padding-left:2rem;opacity:1}
+.parallaxControls>.active:hover>.pointerText,.parallaxControls>.pointerDiv:hover>.pointerText{position:absolute;display:block;top:.1rem;font-size:.8rem;line-height:2rem !important;color:#FF9404;width:10.1rem;height:2rem;opacity:1;left:.4rem;background-color:#FFF;text-align:left;padding-left:2rem}
+.parallaxControls>.pointerDiv{position:relative;cursor:pointer}
+.parallaxControls>.active>.point{border:1px solid #F25622;z-index:2;width:.4rem;border-radius:.2rem;margin-left:2px;background: #F25622}
+.parallaxControls>.pointerDiv>.linePointer{display:none}
+.parallaxControls>.active:hover>.linePointer,.parallaxControls>.pointerDiv:hover>.linePointer,.parallaxControls.showAll>.active>.linePointer{display:inline-block;height:.2rem;width:1.5rem;border-top:1px solid #F25622;position:absolute;top:1rem;bottom:0;z-index:2;left:.4rem}
+.notActive>.pointerDiv{display:none}
+.parallaxControls>.active>.linePointer,.parallaxControls>.pointerDiv:hover>.linePointer{left:9rem !important}
+.parallaxControls.showAll>.pointerDiv>.pointerText:hover{opacity:1;}
+.parallaxControls.showAll>.active>.linePointer,.parallaxControls.showAll>.pointerDiv:hover>.linePointer{left:10.1rem !important}
+.parallaxControls.showAll>.active:hover>.pointerText,.parallaxControls.showAll>.pointerDiv:hover>.pointerText{width:10.1rem;font-size:.8rem}
+.parallaxControls.showAll>.pointerDiv:hover>.pointerText{position:absolute;display:block;top:.1rem;font-size:.8rem;line-height:2rem !important;color:#FF9404;width:10.1rem;height:2rem;left:.4rem;background-color:#FFF;text-align:left;padding-left:2rem;opacity:1}
+.parallaxControls.showAll>.active:hover>.pointerText:hover,.parallaxControls.showAll>.active:hover>.pointerText{background-color:#FFF}
+.parallaxControls.showAll>.active>.linePointer{display:block}
+@media(min-width:768px) and (max-width:991px){.parallaxControls.showAll{top:-webkit-calc(50% - 250px);top:-o-calc(50% - 250px);top:calc(50% - 250px);right:2.5rem}
+}
+@media(min-width:576px) and (max-width:767px){.parallaxControls.showAll{right:2.5rem}
+}
+@media screen and (min-width:2000px){.parallaxControls{right:20.4rem}
+.parallaxControls.showAll{top:-moz-calc(50% - 205px);top:-webkit-calc(50% - 250px);top:-o-calc(50% - 250px);top:calc(50% - 250px)}
+}
+@keyframes cssHide{0{opacity:0}
+1%{opacity:1}
+81%{opacity:1}
+100%{opacity:0}
+}
+@-webkit-keyframes cssHide{0{opacity:0}
+1%{opacity:1}
+81%{opacity:1}
+100%{opacity:0}
+}
+.parallaxControls>.active>.linePointer{opacity:0;display:inline-block;height:.2rem;width:1.5rem;border-top:1px solid #F25622;position:absolute;top:1rem;bottom:0;z-index:2;left:9rem !important;animation-name:cssHide;animation-duration:6s}
+.parallaxControls>.active:hover>.linePointer{opacity:1;display:inline-block;height:.2rem;width:1.5rem;border-top:1px solid #F25622;position:absolute;top:1rem;bottom:0;z-index:2;left:9rem !important}
+.parallaxControls>.active>.pointerText{margin-left: 1.1rem !important;position:absolute;display:block;top:.1rem;font-size:.8rem;line-height:2rem !important;color:#FF9404;width:10.1rem;height:2rem;opacity:0;line-height:2rem !important;left:.3rem !important;padding-left:1.5rem !important;background-color:#FFF;text-align:left;padding-left:2rem;animation-name:cssHide;animation-duration:6s}
+.parallaxControls>.active:hover>.pointerText{margin-left: 1.1rem !important;position:absolute;display:block;top:.1rem;font-size:.8rem;line-height:2.6rem !important;color:#FF9404;width:10.1rem;height:2rem;opacity:1;line-height:2rem !important;left:.3rem !important;padding-left:1.5rem !important;background-color:#FFF;text-align:left;padding-left:2rem}
+.parallaxControls>.active>.linePointer.artificialHover,.parallaxControls>.pointerDiv>.linePointer.artificialHover{opacity:0;display:inline-block;height:.2rem;width:1.5rem;border-top:1px solid #F25622;position:absolute;top:1rem;bottom:0;z-index:2;left:9rem !important;animation-name:cssHide;animation-duration:6s}
+.parallaxControls>.active:hover>.linePointer,.parallaxControls>.pointerDiv:hover>.linePointer{opacity:1;display:inline-block;height:.2rem;width:1.5rem;border-top:1px solid #F25622;position:absolute;top:1rem;bottom:0;z-index:2;left:9rem !important}
+.parallaxControls>.pointerDiv>.pointerText.artificialHover{position:absolute;display:block;top:.1rem;font-size:.8rem;line-height:2rem !important;color:#FF9404;width:10.1rem;height:2rem;opacity:0;line-height:2rem !important;left:.3rem !important;padding-left:1.5rem !important;background-color:#FFF;text-align:left;padding-left:2rem;animation-name:cssHide;animation-duration:6s}
+.parallaxControls>.pointerDiv:hover>.pointerText{position:absolute;display:block;top:.1rem;font-size:.8rem;line-height:2rem !important;color:#FF9404;width:10.1rem;height:2rem;opacity:1;line-height:2rem !important;left:.3rem !important;padding-left:1.5rem !important;background-color:#FFF;text-align:left;padding-left:2rem}
+.parallaxControls{width:11rem !important}
+.parallaxControls>.pointerDiv>.point{margin-left:190px !important}
+.parallaxControls>.active:hover>.pointerText,.parallaxControls>.pointerDiv:hover>.pointerText,.parallaxControls>.pointerDiv>.pointerText.artificialHover{margin-left: 1.1rem !important;line-height:2rem !important;left:.3rem !important;padding-left:1.5rem !important}
+.parallaxControls>.active:hover>.linePointer,.parallaxControls>.pointerDiv:hover>.linePointer,.parallaxControls>.active>.linePointer.artificialHover,.parallaxControls>.pointerDiv>.linePointer.artificialHover{left:10.1rem !important}
+.parallaxControls>.active:hover>.point,.parallaxControls>.pointerDiv:hover>.point,.parallaxControls>.active>.point{margin-left:189px !important}
